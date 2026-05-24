@@ -20,14 +20,14 @@ arxiv = ArxivQueryRun(api_wrapper=api_wrapper_arxiv)
 
 search = DuckDuckGoSearchRun(name="DuckDuckGo Search", description="Search the web using DuckDuckGo.")
 
-st.set_page_config(page_title="Querylytic", page_icon=":robot_face:", layout="centered")
-st.title("Querylytic :robot_face:")
+st.set_page_config(page_title="DentWise", page_icon=":tooth:", layout="centered")
+st.title("DentWise :tooth:")
 
 if "messages" not in st.session_state:
     st.session_state.messages = [
         {
             "role": "assistant",
-            "content": "Hello! I am Querylytic, your AI assistant. Who can search the web for you and answer your questions. How can I help you today?"
+            "content": "Hello! I am DentWise, your AI assistant for dental tips and advice. Ask me anything about dental care, oral hygiene, or related topics! How can I help you today?"
         }
     ]
 
